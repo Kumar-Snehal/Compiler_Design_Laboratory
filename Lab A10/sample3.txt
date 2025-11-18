@@ -1,0 +1,18 @@
+prog
+    int a;
+    int b;
+    float result;
+
+    scan a
+    scan b
+
+    while a < 10 do
+        if b > 5 and b < 20 then
+            result := a * 2 + b;
+        else
+            result := (a + b) * 2;
+        end
+        print result
+        a := a + 1;
+    end
+end

@@ -1,0 +1,13 @@
+start
+
+    int a b c;
+    float a3 a4;
+    bool b1;
+    a := 450;
+    b := 200;  
+    if a = 5 
+        then read x
+    else
+        out 3
+    end
+end

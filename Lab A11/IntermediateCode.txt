@@ -1,0 +1,27 @@
+scan d
+a = 5
+t1 = 2 * 8
+b = t1
+t2 = a + d
+c = t2
+L3:
+t3 = c < 10
+ifZ t3 goto L4
+t4 = b > 5
+t5 = b < 20
+t6 = t4 and t5
+ifZ t6 goto L1
+t7 = a * 2
+t8 = t7 + b
+result = t8
+goto L2
+L1:
+t9 = a + b
+t10 = t9 * 2
+result = t10
+L2:
+print result
+t11 = a + 1
+a = t11
+goto L3
+L4:

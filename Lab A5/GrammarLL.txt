@@ -1,0 +1,6 @@
+S U V W
+a b c d ( ) $
+S - UVW
+U - (S) | aSb | d
+V - aV | e
+W - cW | e

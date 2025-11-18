@@ -1,0 +1,12 @@
+S
+( a d
+) b $
+U
+( a d
+a c ) b $
+V
+a e
+c ) b $
+W
+c e
+) b $

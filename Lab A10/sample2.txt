@@ -1,0 +1,19 @@
+prog 
+    int a;
+    a:=10;
+    b:=1;
+    c:=1;
+    d:=0;
+    while a>0 do
+        temp:=b+c+d;
+        d:=c;
+        c:=b;
+        b:=temp;
+        print d
+    end
+    if b>100 then
+        print "IF"
+    else
+        print "ELSE"
+    end
+end
