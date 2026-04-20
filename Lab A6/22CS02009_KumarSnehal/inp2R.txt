@@ -1,8 +1,0 @@
-start
-
-    int a b c;
-    bool b1;
-    a := 450;
-    b := 200  
-   
-end
