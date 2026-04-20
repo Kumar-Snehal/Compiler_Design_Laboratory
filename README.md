@@ -18,6 +18,8 @@ This repository contains practical implementations of core compiler design phase
 
 ## Compilation and Running Guide
 
+For in detail guide to run, the pdf report in each Lab Folder contains the steps to run the programs for the corresponding Lab.
+
 ### Standard C++ Files (Labs A1, A2, A4, A5, A7, A11)
 To compile and run the standalone C++ parser and optimizer implementations:
 ```
